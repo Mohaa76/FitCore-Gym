@@ -1,0 +1,643 @@
+body {
+    font-family: "Inter", sans-serif;
+}
+
+/* =======================================  اول سيكشن  =======================================*/
+
+
+.firstDiv {
+    background-color: #F9FAFB;
+    height: 300px;
+    padding: 80px 24px;
+    margin: auto;
+}
+
+
+.innerDiv1 {
+    margin: auto;
+    height: 440px;
+    width: 1000px;
+}
+
+.firstDiv1 {
+    height: 440px;
+    width: 550px;
+    display: inline-block;
+}
+
+h1 {
+    font-size: 32px;
+    size: 60px;
+    font-weight: 700;
+    color: #101828;
+}
+
+p {
+    line-height: 25px;
+    color: #4a5565;
+    font-weight: 400;
+    size: 20px;
+}
+
+.button1 {
+    background-color: #000000;
+    color: white;
+    border-radius: 8px;
+    height: 62.5px;
+    width: 213.73px;
+    border: 0px solid #FFFFFF;
+    margin: 0 16px 0 0;
+    padding: 16px 32px 16px 32px;
+}
+
+.button2 {
+    background-color: #FCFDFD;
+    color: #364153;
+    border-radius: 8px;
+    height: 62.5px;
+    width: 159.824px;
+    border: 1px solid;
+    margin: 0 16px 0 0;
+    padding: 16px 32px 16px 32px;
+}
+
+.firstDiv2 {
+    height: 280px;
+    width: 370px;
+    display: inline-block;
+}
+
+img {
+    height: 284px;
+    width: 284px;
+    border-radius: 15px;
+}
+
+
+
+/*======================================= تاني سيكشن =======================================*/
+
+.secondDiv {
+    background-color: #FFFFFF;
+    height: 900px;
+    padding: 80px 24px;
+    text-align: center;
+}
+
+.secondDiv1 {
+    margin-bottom: 60px;
+}
+
+.p2 {
+    font-size: 20px;
+    line-height: 28px;
+    text-align: center;
+    height: 55.9688px;
+    text-align: center;
+}
+
+.secondDiv2 {
+    width: fit-content;
+    margin: auto;
+}
+
+.card {
+
+    float: left;
+    margin-right: 30px;
+}
+
+.clr {
+    clear: both;
+}
+
+.secondDiv2 .card {
+    width: 250px;
+    padding: 30px 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.icon {
+    width: fit-content;
+    margin: auto;
+}
+
+.icon-inner {
+    width: 25px;
+    height: 25px;
+    background: white;
+    border-radius: 8px;
+}
+
+.card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #444;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.blue {
+    background: #e4ecff;
+}
+
+.blue .icon {
+    background: #457BFF;
+}
+
+.green {
+    background: #d9f5e6;
+}
+
+.green .icon {
+    background: #3FA865;
+    border-radius: 15px;
+}
+
+.green .icon-inner {
+    border-radius: 50%;
+}
+
+.purple {
+    background: #f1e4ff;
+}
+
+.purple .icon {
+    background: #8a3ffc;
+}
+
+.secondDiv3 {
+    width: fit-content;
+    margin: auto;
+    margin-bottom: 50px;
+    margin-top: 50px;
+
+}
+
+.imgDiv3 {
+
+    height: 319.992px;
+    width: 552px;
+    margin-top: 50px;
+}
+
+.secondDiv3-left {
+    float: left;
+    margin-right: 50px;
+
+}
+
+.secondDiv3-right {
+    float: left;
+}
+
+.secondDiv3-right1 {
+    width: 552px;
+    border-left: 3px solid #000000;
+    margin: 0 0 16px 0;
+    padding: 0 0 0 24px;
+}
+
+.secondDiv3 h3 {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 36px;
+    text-align: left;
+
+}
+
+.secondDiv3-right1 p {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    text-align: left;
+
+}
+
+
+h4 {
+    text-align: left;
+    margin: 0 0 4px 0;
+}
+
+
+/* =======================================تالت سيكشن =======================================*/
+
+.thirdDiv {
+    background-color: #F9FAFB;
+    height: 600px;
+    padding: 80px 24px;
+    text-align: center;
+}
+
+.thirdDiv p {
+    font-size: 20px;
+    line-height: 28px;
+    text-align: center;
+    text-align: center;
+}
+
+.thirdDiv2 {
+   width: fit-content;
+    margin: auto;
+}
+
+.thirdDiv2 .card {
+    width: 250px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.card .icon img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.card .icon h4 {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 5px 0;
+}
+
+.card .icon p {
+    font-size: 14px;
+    color: #666;
+    margin: 0;
+}
+
+.card>p {
+    font-size: 14px;
+    color: #333;
+    margin-top: 10px;
+    line-height: 1.5;
+}
+
+
+.men1 {
+    background-color: #EFF6FF;
+}
+
+.men2 {
+    background-color: #ECFDF5;
+
+}
+
+.men3 {
+    background-color: #FAF5FF;
+
+}
+
+.thirdDiv3 {
+    margin: auto;
+    height: 170.977px;
+    width: 1152px;
+    background-color: #F1F5F9;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+.innerDiv3 {
+    margin: auto;
+    margin-top: 50px;
+}
+
+.staticDiv1 {
+    height: 71.9766px;
+    width: 239.25px;
+    display: inline-block;
+}
+
+.staticDiv1-inner1 {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 40px;
+    text-align: center;
+}
+
+.staticDiv1-inner2 {
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+    word-spacing: 0px;
+}
+
+
+.staticDiv2 {
+    height: 71.9766px;
+    width: 239.25px;
+    display: inline-block;
+}
+
+.staticDiv2-inner1 {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 40px;
+    text-align: center;
+}
+
+.staticDiv2-inner2 {
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+    word-spacing: 0px;
+}
+
+
+
+
+.staticDiv3 {
+    height: 71.9766px;
+    width: 239.25px;
+    display: inline-block;
+}
+
+
+.staticDiv3-inner1 {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 40px;
+    text-align: center;
+}
+
+.staticDiv3-inner2 {
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+    word-spacing: 0px;
+}
+
+
+
+.staticDiv4 {
+    height: 71.9766px;
+    width: 239.25px;
+    display: inline-block;
+}
+
+.staticDiv4-inner1 {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 40px;
+    text-align: center;
+}
+
+.staticDiv4-inner2 {
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+    word-spacing: 0px;
+}
+
+/*============================================= رابع سيكشن =======================================  */
+
+
+.forthDiv {
+    background-color: #FBFBFB;
+    height: 1200px;
+    padding: 80px 24px;
+}
+
+.innerDiv4 {
+    margin: auto;
+    margin-top: 50px;
+    text-align: center;
+}
+
+.form {
+    background-color: #F9FAFB;
+    font-size: 16px;
+    line-height: 24px;
+    word-spacing: 0px;
+    height: 869.672px;
+    width: 895.992px;
+    border: 0px solid #000000;
+    padding: 48px 48px 48px 48px;
+    margin: auto;
+    border-radius: 30px;
+
+}
+
+.names {
+    display: inline-block;
+    background-color: red;
+}
+
+.FName {
+    display: inline-block;
+
+}
+
+.LName {
+    display: inline-block;
+
+}
+
+/* ============================================= خامس سيكشن ======================================= */
+
+.fifthDiv {
+    background-color: #101828;
+    height: 500px;
+    border: 0px solid #FFFFFF;
+    padding: 80px 24px;
+    text-align: center;
+}
+
+.innerDiv5 {
+    height: 349.383px;
+    width: 1152px;
+    margin: auto;
+}
+
+.div5top {
+
+    height: 247.922px;
+    width: 1152px;
+    margin-bottom: 50px;
+    display: inline-block;
+}
+
+.topRight {
+    height: 247.922px;
+    width: 500px;
+    display: inline-block;
+    text-align: left;
+
+}
+
+.topRight h3 {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 36px;
+    word-spacing: 0px;
+    color: white;
+}
+
+.topRight p {
+    font-size: 18px;
+    line-height: 29.25px;
+    word-spacing: 0px;
+    color: #99a1af;
+}
+
+.topRight a {
+    font-size: 16px;
+    line-height: 24px;
+    word-spacing: 0px;
+    color: #99a1af;
+    text-decoration: none;
+}
+
+.topCenter {
+    height: 247.922px;
+    width: 250px;
+    display: inline-block;
+    position: relative;
+    bottom: 65px;
+}
+
+.topCenter h4 {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 28px;
+    word-spacing: 0px;
+    color: white;
+}
+
+.topCenter ul li a {
+    font-size: 18px;
+    line-height: 29.25px;
+    word-spacing: 0px;
+    color: #99a1af;
+    text-decoration: none;
+    text-align: left;
+}
+
+ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+    text-align: left;
+}
+
+.topLeft {
+    text-align: left;
+    height: 247.922px;
+    width: 250px;
+    display: inline-block;
+    position: relative;
+    top: 100px;
+
+}
+
+.topLeft h4 {
+    height: 0px;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    word-spacing: 0px;
+}
+
+.topLeft h5 {
+    height: 0px;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    word-spacing: 0px;
+
+}
+
+.topLeft p {
+    color: #99a1af;
+    font-size: 13px;
+    line-height: 24px;
+    word-spacing: 0px;
+}
+
+
+.div5bottom {
+    height: 53.4609px;
+    width: 1000px;
+    position: relative;
+    top: 170px;
+    margin: auto;
+    border-top: 1px solid #293345;
+}
+
+.div5bottom p {
+    text-align: left;
+    font-size: 14px;
+    line-height: 20px;
+    word-spacing: 0px;
+}
+
+.div5bottom a {
+    text-align: right;
+    font-size: 14px;
+    line-height: 20px;
+    color: #6a7282;
+    text-decoration: none;
+    margin: 10px;
+}
+
+/*                           ---------------------------------------------                        */
+
+
+
+input {
+    height: 62.9531px;
+    width: 387.984px;
+    border: 2px solid rgba(84, 102, 17, 0.274);
+    padding: 16px 24px 16px 24px;
+    border-radius: 10px;
+    background-color: #F9FAFB;
+}
+
+label {
+    color: #364153;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 28px;
+    word-spacing: 0px;
+}
+
+select {
+    height: 58.9688px;
+    width: 799.992px;
+    border: 2px solid #726b6b;
+    padding: 16px 24px 16px 24px;
+    border-radius: 15px;
+    background-color: #F9FAFB;
+    border: 2px solid rgba(84, 102, 17, 0.274);
+
+}
+
+textarea {
+    height: 96px;
+    width: 799.992px;
+    border: 2px solid #6b6666;
+    padding: 16px 24px 16px 24px;
+    background-color: #F9FAFB;
+    border: 2px solid rgba(84, 102, 17, 0.274);
+
+}
+
+.form button {
+    color: white;
+    border-radius: 13px;
+    height: 59.9531px;
+    width: 799.992px;
+    border: 0px solid #7c7a7a;
+    margin: 0 0 24px 0;
+    padding: 16px 32px 16px 32px;
+    background-color: #000000;
+}
